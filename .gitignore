@@ -1,0 +1,36 @@
+# Stack build artifacts
+.stack-work/
+
+# Cabal build artifacts
+dist/
+dist-newstyle/
+cabal.project.local
+cabal.project.local.*
+setup-config
+
+# GHCi history
+.ghci
+.ghc.environment.*
+
+# SQLite database
+*.db
+
+# Editor / IDE
+*.swp
+*.swo
+*~
+*.kate-swp
+*#
+.#*
+\#*\#
+/.vscode/
+.idea/
+*.iml
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Executáveis locais
+/url-shortner
+/url-shortner-exe

@@ -1,0 +1,7 @@
+# HLint configuration file
+# See: https://github.com/ndmitchell/hlint/blob/master/README.md
+
+# Example: ignore a specific hint
+# - ignore: {name: Use camelCase}
+
+# You can add custom rules here.
